@@ -1,4 +1,4 @@
-{% set version = "13.70" %}
+{% set version = "13.71" %}
 # https://metacpan.org/dist/Image-ExifTool/changes
 # Use ^^^^^^^^^^^^^^^^ to check Check if the release is a production release.
 
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/exiftool/exiftool/archive/refs/tags/{{ version }}.tar.gz
-  sha256: 8595934072836d89a956e565a58c820d8c3e012a0e4d17a2af527d6880eedac5
+  sha256: 271030b6882de268b7a6b45d62289b549b1560bb2803df135c421b78f62856c7
 
 build:
   number: 0
